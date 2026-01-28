@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Path \"F:\\\\dev\\\\ProjectGD\\\\tools\" -Force)",
+      "Bash(New-Item -ItemType Directory -Path \"F:\\\\dev\\\\ProjectGD\\\\game-export\\\\scripts\" -Force)",
+      "Bash(New-Item -ItemType Directory -Path \"F:\\\\dev\\\\ProjectGD\\\\game-export\\\\context\" -Force)",
+      "Bash(powershell.exe -Command:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \"F:\\\\dev\\\\ProjectGD\\\\tools\\\\export-game-scripts.ps1\" -Verbose)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \"F:\\\\dev\\\\ProjectGD\\\\tools\\\\export-game-scripts.ps1\")"
+    ]
+  }
+}
